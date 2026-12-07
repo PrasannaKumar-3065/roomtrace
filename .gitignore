@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+hotel_agent_state.json
+hotel_agent_state.tmp
+hotel_agent.log
